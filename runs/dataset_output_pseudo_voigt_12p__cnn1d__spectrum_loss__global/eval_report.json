@@ -1,0 +1,19 @@
+{
+  "dataset_model_type": "pseudo_voigt",
+  "num_peaks": 12,
+  "scaled_mse": 0.20936482475311619,
+  "scaled_rmse": 0.45756401164549226,
+  "scaled_mae": 0.3457570885696541,
+  "scaled_r2": -2.0162526391967406,
+  "inference_ms_per_sample": 0.21096529997885227,
+  "device": "cuda",
+  "norm": "global",
+  "raw_mse": 2161.66160478933,
+  "raw_rmse": 46.49367273930217,
+  "raw_mae": 24.12203436128314,
+  "raw_r2": 0.9949935125116,
+  "recon_mse": 0.001210939086068646,
+  "recon_rmse": 0.03479855005698723,
+  "recon_mae": 0.026143468270911647,
+  "recon_r2": 0.9826950275583779
+}

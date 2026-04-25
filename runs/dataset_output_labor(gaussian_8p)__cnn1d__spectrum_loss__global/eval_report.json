@@ -1,0 +1,19 @@
+{
+  "dataset_model_type": "gaussian",
+  "num_peaks": 8,
+  "scaled_mse": 0.5662190124616744,
+  "scaled_rmse": 0.7524752570428309,
+  "scaled_mae": 0.5867771371074036,
+  "scaled_r2": -11.33992454825491,
+  "inference_ms_per_sample": 0.20756815001368523,
+  "device": "cuda",
+  "norm": "global",
+  "raw_mse": 7913.3057277240805,
+  "raw_rmse": 88.95676324891818,
+  "raw_mae": 50.7692663916789,
+  "raw_r2": 0.9845937397234261,
+  "recon_mse": 0.034542317489312434,
+  "recon_rmse": 0.18585563615159062,
+  "recon_mae": 0.13671116546201623,
+  "recon_r2": 0.5131142197364298
+}

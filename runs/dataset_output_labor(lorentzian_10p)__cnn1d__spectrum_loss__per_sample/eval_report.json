@@ -1,0 +1,19 @@
+{
+  "dataset_model_type": "lorentzian",
+  "num_peaks": 10,
+  "scaled_mse": 0.16945688647504162,
+  "scaled_rmse": 0.4116514137896791,
+  "scaled_mae": 0.33857698721611973,
+  "scaled_r2": -4.443190645351989,
+  "inference_ms_per_sample": 0.199975000025006,
+  "device": "cuda",
+  "norm": "per_sample",
+  "raw_mse": 2893.4418532755935,
+  "raw_rmse": 53.790722743569766,
+  "raw_mae": 33.56597910932133,
+  "raw_r2": 0.9943945587001056,
+  "recon_mse": 0.001732945983848371,
+  "recon_rmse": 0.04162866781255883,
+  "recon_mae": 0.030585929391299456,
+  "recon_r2": 0.9751774084339428
+}

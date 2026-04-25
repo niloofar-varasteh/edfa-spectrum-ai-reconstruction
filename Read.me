@@ -1,0 +1,390 @@
+
+LORENTZIAN-mlp-8:
+
+python -m src.edfa.train --data_dir "datasets/lorentzian/dataset_output_labor(lorentzian_8p)" --model mlp --norm global
+python -m src.edfa.train --data_dir "datasets/lorentzian/dataset_output_labor(lorentzian_8p)" --model mlp --norm per_sample
+
+LORENTZIAN-cnn-8:
+python -m src.edfa.train --data_dir "datasets/lorentzian/dataset_output_labor(lorentzian_8p)" --model cnn1d --norm global
+python -m src.edfa.train --data_dir "datasets/lorentzian/dataset_output_labor(lorentzian_8p)" --model cnn1d --norm per_sample
+
+lORENTZIAN-mlp-10:
+
+python -m src.edfa.train --data_dir "datasets/lorentzian/dataset_output_labor(lorentzian_10p)" --model mlp --norm global
+python -m src.edfa.train --data_dir "datasets/lorentzian/dataset_output_labor(lorentzian_10p)" --model mlp --norm per_sample
+
+lORENTZIAN-cnn-10:
+
+python -m src.edfa.train --data_dir "datasets/lorentzian/dataset_output_labor(lorentzian_10p)" --model cnn1d --norm global
+python -m src.edfa.train --data_dir "datasets/lorentzian/dataset_output_labor(lorentzian_10p)" --model cnn1d --norm per_sample
+
+lORENTZIAN-mlp-12:
+
+python -m src.edfa.train --data_dir "datasets/lorentzian/dataset_output_labor(lorentzian_12p)" --model mlp --norm global
+python -m src.edfa.train --data_dir "datasets/lorentzian/dataset_output_labor(lorentzian_12p)" --model mlp --norm per_sample
+
+lORENTZIAN-cnn-12:
+
+python -m src.edfa.train --data_dir "datasets/lorentzian/dataset_output_labor(lorentzian_12p)" --model cnn1d --norm global
+python -m src.edfa.train --data_dir "datasets/lorentzian/dataset_output_labor(lorentzian_12p)" --model cnn1d --norm per_sample
+
+
+
+////EVAL
+Lorentzian eval mlp 8:
+
+python -m src.edfa.eval --data_dir "datasets/lorentzian/dataset_output_labor(lorentzian_8p)" --run_dir "runs/dataset_output_labor(lorentzian_8p)__mlp__spectrum_loss__global"
+python -m src.edfa.eval --data_dir "datasets/lorentzian/dataset_output_labor(lorentzian_8p)" --run_dir "runs/dataset_output_labor(lorentzian_8p)__mlp__spectrum_loss__per_sample"
+
+Lorentzian eval cnn 8:
+python -m src.edfa.eval --data_dir "datasets/lorentzian/dataset_output_labor(lorentzian_8p)" --run_dir "runs/dataset_output_labor(lorentzian_8p)__cnn1d__spectrum_loss__global"
+python -m src.edfa.eval --data_dir "datasets/lorentzian/dataset_output_labor(lorentzian_8p)" --run_dir "runs/dataset_output_labor(lorentzian_8p)__cnn1d__spectrum_loss__per_sample"
+
+Lorentzian eval mlp 10:
+
+python -m src.edfa.eval --data_dir "datasets/lorentzian/dataset_output_labor(lorentzian_10p)" --run_dir "runs/dataset_output_labor(lorentzian_10p)__mlp__spectrum_loss__global"
+python -m src.edfa.eval --data_dir "datasets/lorentzian/dataset_output_labor(lorentzian_10p)" --run_dir "runs/dataset_output_labor(lorentzian_10p)__mlp__spectrum_loss__per_sample"
+
+Lorentzian eval cnn 10:
+python -m src.edfa.eval --data_dir "datasets/lorentzian/dataset_output_labor(lorentzian_10p)" --run_dir "runs/dataset_output_labor(lorentzian_10p)__cnn1d__spectrum_loss__global"
+python -m src.edfa.eval --data_dir "datasets/lorentzian/dataset_output_labor(lorentzian_10p)" --run_dir "runs/dataset_output_labor(lorentzian_10p)__cnn1d__spectrum_loss__per_sample"
+
+Lorentzian eval mlp 12:
+python -m src.edfa.eval --data_dir "datasets/lorentzian/dataset_output_labor(lorentzian_12p)" --run_dir "runs/dataset_output_labor(lorentzian_12p)__mlp__spectrum_loss__global"
+python -m src.edfa.eval --data_dir "datasets/lorentzian/dataset_output_labor(lorentzian_12p)" --run_dir "runs/dataset_output_labor(lorentzian_12p)__mlp__spectrum_loss__per_sample"
+
+Lorentzian eval cnn 12:
+python -m src.edfa.eval --data_dir "datasets/lorentzian/dataset_output_labor(lorentzian_12p)" --run_dir "runs/dataset_output_labor(lorentzian_12p)__cnn1d__spectrum_loss__global"
+python -m src.edfa.eval --data_dir "datasets/lorentzian/dataset_output_labor(lorentzian_12p)" --run_dir "runs/dataset_output_labor(lorentzian_12p)__cnn1d__spectrum_loss__per_sample"
+
+
+Lorentzian Plots mlp 8 :
+python -m src.edfa.report_plot --data_dir "datasets/lorentzian/dataset_output_labor(lorentzian_8p)" --run_dir "runs/dataset_output_labor(lorentzian_8p)__mlp__spectrum_loss__global" --index 10 --save
+python -m src.edfa.report_plot --data_dir "datasets/lorentzian/dataset_output_labor(lorentzian_8p)" --run_dir "runs/dataset_output_labor(lorentzian_8p)__mlp__spectrum_loss__global" --index 37 --save
+python -m src.edfa.report_plot --data_dir "datasets/lorentzian/dataset_output_labor(lorentzian_8p)" --run_dir "runs/dataset_output_labor(lorentzian_8p)__mlp__spectrum_loss__global" --index 200 --save
+python -m src.edfa.report_plot --data_dir "datasets/lorentzian/dataset_output_labor(lorentzian_8p)" --run_dir "runs/dataset_output_labor(lorentzian_8p)__mlp__spectrum_loss__global" --index 999 --save
+
+python -m src.edfa.report_plot --data_dir "datasets/lorentzian/dataset_output_labor(lorentzian_8p)" --run_dir "runs/dataset_output_labor(lorentzian_8p)__mlp__spectrum_loss__per_sample" --index 10 --save
+python -m src.edfa.report_plot --data_dir "datasets/lorentzian/dataset_output_labor(lorentzian_8p)" --run_dir "runs/dataset_output_labor(lorentzian_8p)__mlp__spectrum_loss__per_sample" --index 37 --save
+python -m src.edfa.report_plot --data_dir "datasets/lorentzian/dataset_output_labor(lorentzian_8p)" --run_dir "runs/dataset_output_labor(lorentzian_8p)__mlp__spectrum_loss__per_sample" --index 200 --save
+python -m src.edfa.report_plot --data_dir "datasets/lorentzian/dataset_output_labor(lorentzian_8p)" --run_dir "runs/dataset_output_labor(lorentzian_8p)__mlp__spectrum_loss__per_sample" --index 999 --save
+
+
+Lorentzian Plots cnn 8:
+python -m src.edfa.report_plot --data_dir "datasets/lorentzian/dataset_output_labor(lorentzian_8p)" --run_dir "runs/dataset_output_labor(lorentzian_8p)__cnn1d__spectrum_loss__global" --index 10 --save
+python -m src.edfa.report_plot --data_dir "datasets/lorentzian/dataset_output_labor(lorentzian_8p)" --run_dir "runs/dataset_output_labor(lorentzian_8p)__cnn1d__spectrum_loss__global" --index 37 --save
+python -m src.edfa.report_plot --data_dir "datasets/lorentzian/dataset_output_labor(lorentzian_8p)" --run_dir "runs/dataset_output_labor(lorentzian_8p)__cnn1d__spectrum_loss__global" --index 200 --save
+python -m src.edfa.report_plot --data_dir "datasets/lorentzian/dataset_output_labor(lorentzian_8p)" --run_dir "runs/dataset_output_labor(lorentzian_8p)__cnn1d__spectrum_loss__global" --index 999 --save
+
+python -m src.edfa.report_plot --data_dir "datasets/lorentzian/dataset_output_labor(lorentzian_8p)" --run_dir "runs/dataset_output_labor(lorentzian_8p)__cnn1d__spectrum_loss__per_sample" --index 10 --save
+python -m src.edfa.report_plot --data_dir "datasets/lorentzian/dataset_output_labor(lorentzian_8p)" --run_dir "runs/dataset_output_labor(lorentzian_8p)__cnn1d__spectrum_loss__per_sample" --index 37 --save
+python -m src.edfa.report_plot --data_dir "datasets/lorentzian/dataset_output_labor(lorentzian_8p)" --run_dir "runs/dataset_output_labor(lorentzian_8p)__cnn1d__spectrum_loss__per_sample" --index 200 --save
+python -m src.edfa.report_plot --data_dir "datasets/lorentzian/dataset_output_labor(lorentzian_8p)" --run_dir "runs/dataset_output_labor(lorentzian_8p)__cnn1d__spectrum_loss__per_sample" --index 999 --save
+
+Lorentzian Plots mlp 10:
+python -m src.edfa.report_plot --data_dir "datasets/lorentzian/dataset_output_labor(lorentzian_10p)" --run_dir "runs/dataset_output_labor(lorentzian_10p)__mlp__spectrum_loss__global" --index 10 --save
+python -m src.edfa.report_plot --data_dir "datasets/lorentzian/dataset_output_labor(lorentzian_10p)" --run_dir "runs/dataset_output_labor(lorentzian_10p)__mlp__spectrum_loss__global" --index 37 --save
+python -m src.edfa.report_plot --data_dir "datasets/lorentzian/dataset_output_labor(lorentzian_10p)" --run_dir "runs/dataset_output_labor(lorentzian_10p)__mlp__spectrum_loss__global" --index 200 --save
+python -m src.edfa.report_plot --data_dir "datasets/lorentzian/dataset_output_labor(lorentzian_10p)" --run_dir "runs/dataset_output_labor(lorentzian_10p)__mlp__spectrum_loss__global" --index 999 --save
+
+python -m src.edfa.report_plot --data_dir "datasets/lorentzian/dataset_output_labor(lorentzian_10p)" --run_dir "runs/dataset_output_labor(lorentzian_10p)__mlp__spectrum_loss__per_sample" --index 10 --save
+python -m src.edfa.report_plot --data_dir "datasets/lorentzian/dataset_output_labor(lorentzian_10p)" --run_dir "runs/dataset_output_labor(lorentzian_10p)__mlp__spectrum_loss__per_sample" --index 37 --save
+python -m src.edfa.report_plot --data_dir "datasets/lorentzian/dataset_output_labor(lorentzian_10p)" --run_dir "runs/dataset_output_labor(lorentzian_10p)__mlp__spectrum_loss__per_sample" --index 200 --save
+python -m src.edfa.report_plot --data_dir "datasets/lorentzian/dataset_output_labor(lorentzian_10p)" --run_dir "runs/dataset_output_labor(lorentzian_10p)__mlp__spectrum_loss__per_sample" --index 999 --save
+
+Lorentzian Plots cnn 10:
+python -m src.edfa.report_plot --data_dir "datasets/lorentzian/dataset_output_labor(lorentzian_10p)" --run_dir "runs/dataset_output_labor(lorentzian_10p)__cnn1d__spectrum_loss__global" --index 10 --save
+python -m src.edfa.report_plot --data_dir "datasets/lorentzian/dataset_output_labor(lorentzian_10p)" --run_dir "runs/dataset_output_labor(lorentzian_10p)__cnn1d__spectrum_loss__global" --index 37 --save
+python -m src.edfa.report_plot --data_dir "datasets/lorentzian/dataset_output_labor(lorentzian_10p)" --run_dir "runs/dataset_output_labor(lorentzian_10p)__cnn1d__spectrum_loss__global" --index 200 --save
+python -m src.edfa.report_plot --data_dir "datasets/lorentzian/dataset_output_labor(lorentzian_10p)" --run_dir "runs/dataset_output_labor(lorentzian_10p)__cnn1d__spectrum_loss__global" --index 999 --save
+
+python -m src.edfa.report_plot --data_dir "datasets/lorentzian/dataset_output_labor(lorentzian_10p)" --run_dir "runs/dataset_output_labor(lorentzian_10p)__cnn1d__spectrum_loss__per_sample" --index 10 --save
+python -m src.edfa.report_plot --data_dir "datasets/lorentzian/dataset_output_labor(lorentzian_10p)" --run_dir "runs/dataset_output_labor(lorentzian_10p)__cnn1d__spectrum_loss__per_sample" --index 37 --save
+python -m src.edfa.report_plot --data_dir "datasets/lorentzian/dataset_output_labor(lorentzian_10p)" --run_dir "runs/dataset_output_labor(lorentzian_10p)__cnn1d__spectrum_loss__per_sample" --index 200 --save
+python -m src.edfa.report_plot --data_dir "datasets/lorentzian/dataset_output_labor(lorentzian_10p)" --run_dir "runs/dataset_output_labor(lorentzian_10p)__cnn1d__spectrum_loss__per_sample" --index 999 --save
+
+
+
+Lorentzian Plots mlp 12:
+python -m src.edfa.report_plot --data_dir "datasets/lorentzian/dataset_output_labor(lorentzian_12p)" --run_dir "runs/dataset_output_labor(lorentzian_12p)__mlp__spectrum_loss__global" --index 10 --save
+python -m src.edfa.report_plot --data_dir "datasets/lorentzian/dataset_output_labor(lorentzian_12p)" --run_dir "runs/dataset_output_labor(lorentzian_12p)__mlp__spectrum_loss__global" --index 37 --save
+python -m src.edfa.report_plot --data_dir "datasets/lorentzian/dataset_output_labor(lorentzian_12p)" --run_dir "runs/dataset_output_labor(lorentzian_12p)__mlp__spectrum_loss__global" --index 200 --save
+python -m src.edfa.report_plot --data_dir "datasets/lorentzian/dataset_output_labor(lorentzian_12p)" --run_dir "runs/dataset_output_labor(lorentzian_12p)__mlp__spectrum_loss__global" --index 999 --save
+
+python -m src.edfa.report_plot --data_dir "datasets/lorentzian/dataset_output_labor(lorentzian_12p)" --run_dir "runs/dataset_output_labor(lorentzian_12p)__mlp__spectrum_loss__per_sample" --index 10 --save
+python -m src.edfa.report_plot --data_dir "datasets/lorentzian/dataset_output_labor(lorentzian_12p)" --run_dir "runs/dataset_output_labor(lorentzian_12p)__mlp__spectrum_loss__per_sample" --index 37 --save
+python -m src.edfa.report_plot --data_dir "datasets/lorentzian/dataset_output_labor(lorentzian_12p)" --run_dir "runs/dataset_output_labor(lorentzian_12p)__mlp__spectrum_loss__per_sample" --index 200 --save
+python -m src.edfa.report_plot --data_dir "datasets/lorentzian/dataset_output_labor(lorentzian_12p)" --run_dir "runs/dataset_output_labor(lorentzian_12p)__mlp__spectrum_loss__per_sample" --index 999 --save
+
+Lorentzian Plots cnn 12:
+
+python -m src.edfa.report_plot --data_dir "datasets/lorentzian/dataset_output_labor(lorentzian_12p)" --run_dir "runs/dataset_output_labor(lorentzian_12p)__cnn1d__spectrum_loss__global" --index 10 --save
+python -m src.edfa.report_plot --data_dir "datasets/lorentzian/dataset_output_labor(lorentzian_12p)" --run_dir "runs/dataset_output_labor(lorentzian_12p)__cnn1d__spectrum_loss__global" --index 37 --save
+python -m src.edfa.report_plot --data_dir "datasets/lorentzian/dataset_output_labor(lorentzian_12p)" --run_dir "runs/dataset_output_labor(lorentzian_12p)__cnn1d__spectrum_loss__global" --index 200 --save
+python -m src.edfa.report_plot --data_dir "datasets/lorentzian/dataset_output_labor(lorentzian_12p)" --run_dir "runs/dataset_output_labor(lorentzian_12p)__cnn1d__spectrum_loss__global" --index 999 --save
+
+python -m src.edfa.report_plot --data_dir "datasets/lorentzian/dataset_output_labor(lorentzian_12p)" --run_dir "runs/dataset_output_labor(lorentzian_12p)__cnn1d__spectrum_loss__per_sample" --index 10 --save
+python -m src.edfa.report_plot --data_dir "datasets/lorentzian/dataset_output_labor(lorentzian_12p)" --run_dir "runs/dataset_output_labor(lorentzian_12p)__cnn1d__spectrum_loss__per_sample" --index 37 --save
+python -m src.edfa.report_plot --data_dir "datasets/lorentzian/dataset_output_labor(lorentzian_12p)" --run_dir "runs/dataset_output_labor(lorentzian_12p)__cnn1d__spectrum_loss__per_sample" --index 200 --save
+python -m src.edfa.report_plot --data_dir "datasets/lorentzian/dataset_output_labor(lorentzian_12p)" --run_dir "runs/dataset_output_labor(lorentzian_12p)__cnn1d__spectrum_loss__per_sample" --index 999 --save
+
+////////////////////////////////////////
+
+Gaussian train mlp 8 :
+
+python -m src.edfa.train --data_dir "datasets/gaussian/dataset_output_labor(gaussian_8p)" --model mlp --norm global
+python -m src.edfa.train --data_dir "datasets/gaussian/dataset_output_labor(gaussian_8p)" --model mlp --norm per_sample
+
+Gaussian train cnn 8:
+python -m src.edfa.train --data_dir "datasets/gaussian/dataset_output_labor(gaussian_8p)" --model cnn1d --norm global
+python -m src.edfa.train --data_dir "datasets/gaussian/dataset_output_labor(gaussian_8p)" --model cnn1d --norm per_sample
+
+Gaussian train mlp 10:
+
+python -m src.edfa.train --data_dir "datasets/gaussian/dataset_output_labor(gaussian_10p)" --model mlp --norm global
+python -m src.edfa.train --data_dir "datasets/gaussian/dataset_output_labor(gaussian_10p)" --model mlp --norm per_sample
+
+Gaussian train cnn 10:
+
+python -m src.edfa.train --data_dir "datasets/gaussian/dataset_output_labor(gaussian_10p)" --model cnn1d --norm global
+python -m src.edfa.train --data_dir "datasets/gaussian/dataset_output_labor(gaussian_10p)" --model cnn1d --norm per_sample
+
+Gaussian train mlp 12:
+python -m src.edfa.train --data_dir "datasets/gaussian/dataset_output_labor(gaussian_12p)" --model mlp --norm global
+python -m src.edfa.train --data_dir "datasets/gaussian/dataset_output_labor(gaussian_12p)" --model mlp --norm per_sample
+
+Gaussian train cnn 12:
+
+python -m src.edfa.train --data_dir "datasets/gaussian/dataset_output_labor(gaussian_12p)" --model cnn1d --norm global
+python -m src.edfa.train --data_dir "datasets/gaussian/dataset_output_labor(gaussian_12p)" --model cnn1d --norm per_sample
+
+
+////eval
+
+Gaussian eval mlp 8:
+
+python -m src.edfa.eval --data_dir "datasets/gaussian/dataset_output_labor(gaussian_8p)" --run_dir "runs/dataset_output_labor(gaussian_8p)__mlp__spectrum_loss__global"
+python -m src.edfa.eval --data_dir "datasets/gaussian/dataset_output_labor(gaussian_8p)" --run_dir "runs/dataset_output_labor(gaussian_8p)__mlp__spectrum_loss__per_sample"
+
+Gaussian eval cnn 8:
+python -m src.edfa.eval --data_dir "datasets/gaussian/dataset_output_labor(gaussian_8p)" --run_dir "runs/dataset_output_labor(gaussian_8p)__cnn1d__spectrum_loss__global"
+python -m src.edfa.eval --data_dir "datasets/gaussian/dataset_output_labor(gaussian_8p)" --run_dir "runs/dataset_output_labor(gaussian_8p)__cnn1d__spectrum_loss__per_sample"
+
+Gaussian eval mlp 10:
+python -m src.edfa.eval --data_dir "datasets/gaussian/dataset_output_labor(gaussian_10p)" --run_dir "runs/dataset_output_labor(gaussian_10p)__mlp__spectrum_loss__global"
+python -m src.edfa.eval --data_dir "datasets/gaussian/dataset_output_labor(gaussian_10p)" --run_dir "runs/dataset_output_labor(gaussian_10p)__mlp__spectrum_loss__per_sample"
+
+Gaussian eval cnn 10:
+
+python -m src.edfa.eval --data_dir "datasets/gaussian/dataset_output_labor(gaussian_10p)" --run_dir "runs/dataset_output_labor(gaussian_10p)__cnn1d__spectrum_loss__per_sample"
+python -m src.edfa.eval --data_dir "datasets/gaussian/dataset_output_labor(gaussian_10p)" --run_dir "runs/dataset_output_labor(gaussian_10p)__cnn1d__spectrum_loss__global"
+
+Gaussian eval mlp 12:
+python -m src.edfa.eval --data_dir "datasets/gaussian/dataset_output_labor(gaussian_12p)" --run_dir "runs/dataset_output_labor(gaussian_12p)__mlp__spectrum_loss__global"
+python -m src.edfa.eval --data_dir "datasets/gaussian/dataset_output_labor(gaussian_12p)" --run_dir "runs/dataset_output_labor(gaussian_12p)__mlp__spectrum_loss__per_sample"
+
+Gaussian eval cnn 12:
+
+python -m src.edfa.eval --data_dir "datasets/gaussian/dataset_output_labor(gaussian_12p)" --run_dir "runs/dataset_output_labor(gaussian_12p)__cnn1d__spectrum_loss__global"
+python -m src.edfa.eval --data_dir "datasets/gaussian/dataset_output_labor(gaussian_12p)" --run_dir "runs/dataset_output_labor(gaussian_12p)__cnn1d__spectrum_loss__per_sample"
+
+/////plots gaussian
+
+gaussian plots mlp 8:
+python -m src.edfa.report_plot --data_dir "datasets/gaussian/dataset_output_labor(gaussian_8p)" --run_dir "runs/dataset_output_labor(gaussian_8p)__mlp__spectrum_loss__global" --index 10 --save
+python -m src.edfa.report_plot --data_dir "datasets/gaussian/dataset_output_labor(gaussian_8p)" --run_dir "runs/dataset_output_labor(gaussian_8p)__mlp__spectrum_loss__global" --index 37 --save
+python -m src.edfa.report_plot --data_dir "datasets/gaussian/dataset_output_labor(gaussian_8p)" --run_dir "runs/dataset_output_labor(gaussian_8p)__mlp__spectrum_loss__global" --index 200 --save
+python -m src.edfa.report_plot --data_dir "datasets/gaussian/dataset_output_labor(gaussian_8p)" --run_dir "runs/dataset_output_labor(gaussian_8p)__mlp__spectrum_loss__global" --index 999 --save
+
+python -m src.edfa.report_plot --data_dir "datasets/gaussian/dataset_output_labor(gaussian_8p)" --run_dir "runs/dataset_output_labor(gaussian_8p)__mlp__spectrum_loss__per_sample" --index 10 --save
+python -m src.edfa.report_plot --data_dir "datasets/gaussian/dataset_output_labor(gaussian_8p)" --run_dir "runs/dataset_output_labor(gaussian_8p)__mlp__spectrum_loss__per_sample" --index 37 --save
+python -m src.edfa.report_plot --data_dir "datasets/gaussian/dataset_output_labor(gaussian_8p)" --run_dir "runs/dataset_output_labor(gaussian_8p)__mlp__spectrum_loss__per_sample" --index 200 --save
+python -m src.edfa.report_plot --data_dir "datasets/gaussian/dataset_output_labor(gaussian_8p)" --run_dir "runs/dataset_output_labor(gaussian_8p)__mlp__spectrum_loss__per_sample" --index 999 --save
+
+gaussian plots cnn 8:
+python -m src.edfa.report_plot --data_dir "datasets/gaussian/dataset_output_labor(gaussian_8p)" --run_dir "runs/dataset_output_labor(gaussian_8p)__cnn1d__spectrum_loss__global" --index 10 --save
+python -m src.edfa.report_plot --data_dir "datasets/gaussian/dataset_output_labor(gaussian_8p)" --run_dir "runs/dataset_output_labor(gaussian_8p)__cnn1d__spectrum_loss__global" --index 37 --save
+python -m src.edfa.report_plot --data_dir "datasets/gaussian/dataset_output_labor(gaussian_8p)" --run_dir "runs/dataset_output_labor(gaussian_8p)__cnn1d__spectrum_loss__global" --index 200 --save
+python -m src.edfa.report_plot --data_dir "datasets/gaussian/dataset_output_labor(gaussian_8p)" --run_dir "runs/dataset_output_labor(gaussian_8p)__cnn1d__spectrum_loss__global" --index 999 --save
+
+python -m src.edfa.report_plot --data_dir "datasets/gaussian/dataset_output_labor(gaussian_8p)" --run_dir "runs/dataset_output_labor(gaussian_8p)__cnn1d__spectrum_loss__per_sample" --index 10 --save
+python -m src.edfa.report_plot --data_dir "datasets/gaussian/dataset_output_labor(gaussian_8p)" --run_dir "runs/dataset_output_labor(gaussian_8p)__cnn1d__spectrum_loss__per_sample" --index 37 --save
+python -m src.edfa.report_plot --data_dir "datasets/gaussian/dataset_output_labor(gaussian_8p)" --run_dir "runs/dataset_output_labor(gaussian_8p)__cnn1d__spectrum_loss__per_sample" --index 200 --save
+python -m src.edfa.report_plot --data_dir "datasets/gaussian/dataset_output_labor(gaussian_8p)" --run_dir "runs/dataset_output_labor(gaussian_8p)__cnn1d__spectrum_loss__per_sample" --index 999 --save
+
+gaussian plots mlp 10:
+python -m src.edfa.report_plot --data_dir "datasets/gaussian/dataset_output_labor(gaussian_10p)" --run_dir "runs/dataset_output_labor(gaussian_10p)__mlp__spectrum_loss__global" --index 10 --save
+python -m src.edfa.report_plot --data_dir "datasets/gaussian/dataset_output_labor(gaussian_10p)" --run_dir "runs/dataset_output_labor(gaussian_10p)__mlp__spectrum_loss__global" --index 37 --save
+python -m src.edfa.report_plot --data_dir "datasets/gaussian/dataset_output_labor(gaussian_10p)" --run_dir "runs/dataset_output_labor(gaussian_10p)__mlp__spectrum_loss__global" --index 200 --save
+python -m src.edfa.report_plot --data_dir "datasets/gaussian/dataset_output_labor(gaussian_10p)" --run_dir "runs/dataset_output_labor(gaussian_10p)__mlp__spectrum_loss__global" --index 999 --save
+
+python -m src.edfa.report_plot --data_dir "datasets/gaussian/dataset_output_labor(gaussian_10p)" --run_dir "runs/dataset_output_labor(gaussian_10p)__mlp__spectrum_loss__per_sample" --index 10 --save
+python -m src.edfa.report_plot --data_dir "datasets/gaussian/dataset_output_labor(gaussian_10p)" --run_dir "runs/dataset_output_labor(gaussian_10p)__mlp__spectrum_loss__per_sample" --index 37 --save
+python -m src.edfa.report_plot --data_dir "datasets/gaussian/dataset_output_labor(gaussian_10p)" --run_dir "runs/dataset_output_labor(gaussian_10p)__mlp__spectrum_loss__per_sample" --index 200 --save
+python -m src.edfa.report_plot --data_dir "datasets/gaussian/dataset_output_labor(gaussian_10p)" --run_dir "runs/dataset_output_labor(gaussian_10p)__mlp__spectrum_loss__per_sample" --index 999 --save
+
+gaussian plots cnn 10:
+python -m src.edfa.report_plot --data_dir "datasets/gaussian/dataset_output_labor(gaussian_10p)" --run_dir "runs/dataset_output_labor(gaussian_10p)__cnn1d__spectrum_loss__global" --index 10 --save
+python -m src.edfa.report_plot --data_dir "datasets/gaussian/dataset_output_labor(gaussian_10p)" --run_dir "runs/dataset_output_labor(gaussian_10p)__cnn1d__spectrum_loss__global" --index 37 --save
+python -m src.edfa.report_plot --data_dir "datasets/gaussian/dataset_output_labor(gaussian_10p)" --run_dir "runs/dataset_output_labor(gaussian_10p)__cnn1d__spectrum_loss__global" --index 200 --save
+python -m src.edfa.report_plot --data_dir "datasets/gaussian/dataset_output_labor(gaussian_10p)" --run_dir "runs/dataset_output_labor(gaussian_10p)__cnn1d__spectrum_loss__global" --index 999 --save
+
+python -m src.edfa.report_plot --data_dir "datasets/gaussian/dataset_output_labor(gaussian_10p)" --run_dir "runs/dataset_output_labor(gaussian_10p)__cnn1d__spectrum_loss__per_sample" --index 10 --save
+python -m src.edfa.report_plot --data_dir "datasets/gaussian/dataset_output_labor(gaussian_10p)" --run_dir "runs/dataset_output_labor(gaussian_10p)__cnn1d__spectrum_loss__per_sample" --index 37 --save
+python -m src.edfa.report_plot --data_dir "datasets/gaussian/dataset_output_labor(gaussian_10p)" --run_dir "runs/dataset_output_labor(gaussian_10p)__cnn1d__spectrum_loss__per_sample" --index 200 --save
+python -m src.edfa.report_plot --data_dir "datasets/gaussian/dataset_output_labor(gaussian_10p)" --run_dir "runs/dataset_output_labor(gaussian_10p)__cnn1d__spectrum_loss__per_sample" --index 999 --save
+
+gaussian plots mlp 12:
+python -m src.edfa.report_plot --data_dir "datasets/gaussian/dataset_output_labor(gaussian_12p)" --run_dir "runs/dataset_output_labor(gaussian_12p)__mlp__spectrum_loss__global" --index 10 --save
+python -m src.edfa.report_plot --data_dir "datasets/gaussian/dataset_output_labor(gaussian_12p)" --run_dir "runs/dataset_output_labor(gaussian_12p)__mlp__spectrum_loss__global" --index 37 --save
+python -m src.edfa.report_plot --data_dir "datasets/gaussian/dataset_output_labor(gaussian_12p)" --run_dir "runs/dataset_output_labor(gaussian_12p)__mlp__spectrum_loss__global" --index 200 --save
+python -m src.edfa.report_plot --data_dir "datasets/gaussian/dataset_output_labor(gaussian_12p)" --run_dir "runs/dataset_output_labor(gaussian_12p)__mlp__spectrum_loss__global" --index 999 --save
+
+python -m src.edfa.report_plot --data_dir "datasets/gaussian/dataset_output_labor(gaussian_12p)" --run_dir "runs/dataset_output_labor(gaussian_12p)__mlp__spectrum_loss__per_sample" --index 10 --save
+python -m src.edfa.report_plot --data_dir "datasets/gaussian/dataset_output_labor(gaussian_12p)" --run_dir "runs/dataset_output_labor(gaussian_12p)__mlp__spectrum_loss__per_sample" --index 37 --save
+python -m src.edfa.report_plot --data_dir "datasets/gaussian/dataset_output_labor(gaussian_12p)" --run_dir "runs/dataset_output_labor(gaussian_12p)__mlp__spectrum_loss__per_sample" --index 200 --save
+python -m src.edfa.report_plot --data_dir "datasets/gaussian/dataset_output_labor(gaussian_12p)" --run_dir "runs/dataset_output_labor(gaussian_12p)__mlp__spectrum_loss__per_sample" --index 999 --save
+
+gaussian plots cnn 12:
+python -m src.edfa.report_plot --data_dir "datasets/gaussian/dataset_output_labor(gaussian_12p)" --run_dir "runs/dataset_output_labor(gaussian_12p)__cnn1d__spectrum_loss__global" --index 10 --save
+python -m src.edfa.report_plot --data_dir "datasets/gaussian/dataset_output_labor(gaussian_12p)" --run_dir "runs/dataset_output_labor(gaussian_12p)__cnn1d__spectrum_loss__global" --index 37 --save
+python -m src.edfa.report_plot --data_dir "datasets/gaussian/dataset_output_labor(gaussian_12p)" --run_dir "runs/dataset_output_labor(gaussian_12p)__cnn1d__spectrum_loss__global" --index 200 --save
+python -m src.edfa.report_plot --data_dir "datasets/gaussian/dataset_output_labor(gaussian_12p)" --run_dir "runs/dataset_output_labor(gaussian_12p)__cnn1d__spectrum_loss__global" --index 999 --save
+
+python -m src.edfa.report_plot --data_dir "datasets/gaussian/dataset_output_labor(gaussian_12p)" --run_dir "runs/dataset_output_labor(gaussian_12p)__cnn1d__spectrum_loss__per_sample" --index 10 --save
+python -m src.edfa.report_plot --data_dir "datasets/gaussian/dataset_output_labor(gaussian_12p)" --run_dir "runs/dataset_output_labor(gaussian_12p)__cnn1d__spectrum_loss__per_sample" --index 37 --save
+python -m src.edfa.report_plot --data_dir "datasets/gaussian/dataset_output_labor(gaussian_12p)" --run_dir "runs/dataset_output_labor(gaussian_12p)__cnn1d__spectrum_loss__per_sample" --index 200 --save
+python -m src.edfa.report_plot --data_dir "datasets/gaussian/dataset_output_labor(gaussian_12p)" --run_dir "runs/dataset_output_labor(gaussian_12p)__cnn1d__spectrum_loss__per_sample" --index 999 --save
+
+
+////pseudo train
+
+pseudo train mlp 8:
+python -m src.edfa.train --data_dir "datasets/pseudo_voigt/dataset_output_pseudo_voigt_8p" --model mlp --norm global
+python -m src.edfa.train --data_dir "datasets/pseudo_voigt/dataset_output_pseudo_voigt_8p" --model mlp --norm per_sample
+
+
+pseudo train cnn 8:
+python -m src.edfa.train --data_dir "datasets/pseudo_voigt/dataset_output_pseudo_voigt_8p" --model cnn1d --norm global
+python -m src.edfa.train --data_dir "datasets/pseudo_voigt/dataset_output_pseudo_voigt_8p" --model cnn1d --norm per_sample
+
+
+pseudo train mlp 10:
+python -m src.edfa.train --data_dir "datasets/pseudo_voigt/dataset_output_pseudo_voigt_10p" --model mlp --norm global
+python -m src.edfa.train --data_dir "datasets/pseudo_voigt/dataset_output_pseudo_voigt_10p" --model mlp --norm per_sample
+
+pseudo train cnn 10:
+python -m src.edfa.train --data_dir "datasets/pseudo_voigt/dataset_output_pseudo_voigt_10p" --model cnn1d --norm global
+python -m src.edfa.train --data_dir "datasets/pseudo_voigt/dataset_output_pseudo_voigt_10p" --model cnn1d --norm per_sample
+
+pseudo train mlp 12:
+
+python -m src.edfa.train --data_dir "datasets/pseudo_voigt/dataset_output_pseudo_voigt_12p" --model mlp --norm global
+python -m src.edfa.train --data_dir "datasets/pseudo_voigt/dataset_output_pseudo_voigt_12p" --model mlp --norm per_sample
+
+
+pseudo train cnn 12:
+python -m src.edfa.train --data_dir "datasets/pseudo_voigt/dataset_output_pseudo_voigt_12p" --model cnn1d --norm global
+python -m src.edfa.train --data_dir "datasets/pseudo_voigt/dataset_output_pseudo_voigt_12p" --model cnn1d --norm per_sample
+
+
+
+////eval pseudo
+
+pseudo eval mlp 8:
+python -m src.edfa.eval --data_dir "datasets/pseudo_voigt/dataset_output_pseudo_voigt_8p" --run_dir "runs/dataset_output_pseudo_voigt_8p__mlp__spectrum_loss__global"
+python -m src.edfa.eval --data_dir "datasets/pseudo_voigt/dataset_output_pseudo_voigt_8p" --run_dir "runs/dataset_output_pseudo_voigt_8p__mlp__spectrum_loss__per_sample"
+
+pseudo eval cnn 8:
+python -m src.edfa.eval --data_dir "datasets/pseudo_voigt/dataset_output_pseudo_voigt_8p" --run_dir "runs/dataset_output_pseudo_voigt_8p__cnn1d__spectrum_loss__global"
+python -m src.edfa.eval --data_dir "datasets/pseudo_voigt/dataset_output_pseudo_voigt_8p" --run_dir "runs/dataset_output_pseudo_voigt_8p__cnn1d__spectrum_loss__per_sample"
+
+pseudo eval mlp 10:
+python -m src.edfa.eval --data_dir "datasets/pseudo_voigt/dataset_output_pseudo_voigt_10p" --run_dir "runs/dataset_output_pseudo_voigt_10p__mlp__spectrum_loss__global"
+python -m src.edfa.eval --data_dir "datasets/pseudo_voigt/dataset_output_pseudo_voigt_10p" --run_dir "runs/dataset_output_pseudo_voigt_10p__mlp__spectrum_loss__per_sample"
+
+pseudo eval cnn 10:
+python -m src.edfa.eval --data_dir "datasets/pseudo_voigt/dataset_output_pseudo_voigt_10p" --run_dir "runs/dataset_output_pseudo_voigt_10p__cnn1d__spectrum_loss__global"
+python -m src.edfa.eval --data_dir "datasets/pseudo_voigt/dataset_output_pseudo_voigt_10p" --run_dir "runs/dataset_output_pseudo_voigt_10p__cnn1d__spectrum_loss__per_sample"
+
+pseudo eval mlp 12:
+python -m src.edfa.eval --data_dir "datasets/pseudo_voigt/dataset_output_pseudo_voigt_12p" --run_dir "runs/dataset_output_pseudo_voigt_12p__mlp__spectrum_loss__global"
+python -m src.edfa.eval --data_dir "datasets/pseudo_voigt/dataset_output_pseudo_voigt_12p" --run_dir "runs/dataset_output_pseudo_voigt_12p__mlp__spectrum_loss__per_sample"
+
+pseudo eval cnn 12:
+python -m src.edfa.eval --data_dir "datasets/pseudo_voigt/dataset_output_pseudo_voigt_12p" --run_dir "runs/dataset_output_pseudo_voigt_12p__cnn1d__spectrum_loss__global"
+python -m src.edfa.eval --data_dir "datasets/pseudo_voigt/dataset_output_pseudo_voigt_12p" --run_dir "runs/dataset_output_pseudo_voigt_12p__cnn1d__spectrum_loss__per_sample"
+
+
+///plots pseudo
+
+pseudo plots mlp 8:
+python -m src.edfa.report_plot --data_dir "datasets/pseudo_voigt/dataset_output_pseudo_voigt_8p" --run_dir "runs/dataset_output_pseudo_voigt_8p__mlp__spectrum_loss__global" --index 10 --save
+python -m src.edfa.report_plot --data_dir "datasets/pseudo_voigt/dataset_output_pseudo_voigt_8p" --run_dir "runs/dataset_output_pseudo_voigt_8p__mlp__spectrum_loss__global" --index 37 --save
+python -m src.edfa.report_plot --data_dir "datasets/pseudo_voigt/dataset_output_pseudo_voigt_8p" --run_dir "runs/dataset_output_pseudo_voigt_8p__mlp__spectrum_loss__global" --index 200 --save
+python -m src.edfa.report_plot --data_dir "datasets/pseudo_voigt/dataset_output_pseudo_voigt_8p" --run_dir "runs/dataset_output_pseudo_voigt_8p__mlp__spectrum_loss__global" --index 999 --save
+
+python -m src.edfa.report_plot --data_dir "datasets/pseudo_voigt/dataset_output_pseudo_voigt_8p" --run_dir "runs/dataset_output_pseudo_voigt_8p__mlp__spectrum_loss__per_sample" --index 10 --save
+python -m src.edfa.report_plot --data_dir "datasets/pseudo_voigt/dataset_output_pseudo_voigt_8p" --run_dir "runs/dataset_output_pseudo_voigt_8p__mlp__spectrum_loss__per_sample" --index 37 --save
+python -m src.edfa.report_plot --data_dir "datasets/pseudo_voigt/dataset_output_pseudo_voigt_8p" --run_dir "runs/dataset_output_pseudo_voigt_8p__mlp__spectrum_loss__per_sample" --index 200 --save
+python -m src.edfa.report_plot --data_dir "datasets/pseudo_voigt/dataset_output_pseudo_voigt_8p" --run_dir "runs/dataset_output_pseudo_voigt_8p__mlp__spectrum_loss__per_sample" --index 999 --save
+
+pseudo plots cnn 8:
+python -m src.edfa.report_plot --data_dir "datasets/pseudo_voigt/dataset_output_pseudo_voigt_8p" --run_dir "runs/dataset_output_pseudo_voigt_8p__cnn1d__spectrum_loss__global" --index 10 --save
+python -m src.edfa.report_plot --data_dir "datasets/pseudo_voigt/dataset_output_pseudo_voigt_8p" --run_dir "runs/dataset_output_pseudo_voigt_8p__cnn1d__spectrum_loss__global" --index 37 --save
+python -m src.edfa.report_plot --data_dir "datasets/pseudo_voigt/dataset_output_pseudo_voigt_8p" --run_dir "runs/dataset_output_pseudo_voigt_8p__cnn1d__spectrum_loss__global" --index 200 --save
+python -m src.edfa.report_plot --data_dir "datasets/pseudo_voigt/dataset_output_pseudo_voigt_8p" --run_dir "runs/dataset_output_pseudo_voigt_8p__cnn1d__spectrum_loss__global" --index 999 --save
+
+python -m src.edfa.report_plot --data_dir "datasets/pseudo_voigt/dataset_output_pseudo_voigt_8p" --run_dir "runs/dataset_output_pseudo_voigt_8p__cnn1d__spectrum_loss__per_sample" --index 10 --save
+python -m src.edfa.report_plot --data_dir "datasets/pseudo_voigt/dataset_output_pseudo_voigt_8p" --run_dir "runs/dataset_output_pseudo_voigt_8p__cnn1d__spectrum_loss__per_sample" --index 37 --save
+python -m src.edfa.report_plot --data_dir "datasets/pseudo_voigt/dataset_output_pseudo_voigt_8p" --run_dir "runs/dataset_output_pseudo_voigt_8p__cnn1d__spectrum_loss__per_sample" --index 200 --save
+python -m src.edfa.report_plot --data_dir "datasets/pseudo_voigt/dataset_output_pseudo_voigt_8p" --run_dir "runs/dataset_output_pseudo_voigt_8p__cnn1d__spectrum_loss__per_sample" --index 999 --save
+
+pseudo plots mlp 10:
+python -m src.edfa.report_plot --data_dir "datasets/pseudo_voigt/dataset_output_pseudo_voigt_10p" --run_dir "runs/dataset_output_pseudo_voigt_10p__mlp__spectrum_loss__global" --index 10 --save
+python -m src.edfa.report_plot --data_dir "datasets/pseudo_voigt/dataset_output_pseudo_voigt_10p" --run_dir "runs/dataset_output_pseudo_voigt_10p__mlp__spectrum_loss__global" --index 37 --save
+python -m src.edfa.report_plot --data_dir "datasets/pseudo_voigt/dataset_output_pseudo_voigt_10p" --run_dir "runs/dataset_output_pseudo_voigt_10p__mlp__spectrum_loss__global" --index 200 --save
+python -m src.edfa.report_plot --data_dir "datasets/pseudo_voigt/dataset_output_pseudo_voigt_10p" --run_dir "runs/dataset_output_pseudo_voigt_10p__mlp__spectrum_loss__global" --index 999 --save
+
+python -m src.edfa.report_plot --data_dir "datasets/pseudo_voigt/dataset_output_pseudo_voigt_10p" --run_dir "runs/dataset_output_pseudo_voigt_10p__mlp__spectrum_loss__per_sample" --index 10 --save
+python -m src.edfa.report_plot --data_dir "datasets/pseudo_voigt/dataset_output_pseudo_voigt_10p" --run_dir "runs/dataset_output_pseudo_voigt_10p__mlp__spectrum_loss__per_sample" --index 37 --save
+python -m src.edfa.report_plot --data_dir "datasets/pseudo_voigt/dataset_output_pseudo_voigt_10p" --run_dir "runs/dataset_output_pseudo_voigt_10p__mlp__spectrum_loss__per_sample" --index 200 --save
+python -m src.edfa.report_plot --data_dir "datasets/pseudo_voigt/dataset_output_pseudo_voigt_10p" --run_dir "runs/dataset_output_pseudo_voigt_10p__mlp__spectrum_loss__per_sample" --index 999 --save
+
+pseudo plots cnn 10:
+python -m src.edfa.report_plot --data_dir "datasets/pseudo_voigt/dataset_output_pseudo_voigt_10p" --run_dir "runs/dataset_output_pseudo_voigt_10p__cnn1d__spectrum_loss__global" --index 10 --save
+python -m src.edfa.report_plot --data_dir "datasets/pseudo_voigt/dataset_output_pseudo_voigt_10p" --run_dir "runs/dataset_output_pseudo_voigt_10p__cnn1d__spectrum_loss__global" --index 37 --save
+python -m src.edfa.report_plot --data_dir "datasets/pseudo_voigt/dataset_output_pseudo_voigt_10p" --run_dir "runs/dataset_output_pseudo_voigt_10p__cnn1d__spectrum_loss__global" --index 200 --save
+python -m src.edfa.report_plot --data_dir "datasets/pseudo_voigt/dataset_output_pseudo_voigt_10p" --run_dir "runs/dataset_output_pseudo_voigt_10p__cnn1d__spectrum_loss__global" --index 999 --save
+
+python -m src.edfa.report_plot --data_dir "datasets/pseudo_voigt/dataset_output_pseudo_voigt_10p" --run_dir "runs/dataset_output_pseudo_voigt_10p__cnn1d__spectrum_loss__per_sample" --index 10 --save
+python -m src.edfa.report_plot --data_dir "datasets/pseudo_voigt/dataset_output_pseudo_voigt_10p" --run_dir "runs/dataset_output_pseudo_voigt_10p__cnn1d__spectrum_loss__per_sample" --index 37 --save
+python -m src.edfa.report_plot --data_dir "datasets/pseudo_voigt/dataset_output_pseudo_voigt_10p" --run_dir "runs/dataset_output_pseudo_voigt_10p__cnn1d__spectrum_loss__per_sample" --index 200 --save
+python -m src.edfa.report_plot --data_dir "datasets/pseudo_voigt/dataset_output_pseudo_voigt_10p" --run_dir "runs/dataset_output_pseudo_voigt_10p__cnn1d__spectrum_loss__per_sample" --index 999 --save
+
+pseudo plots mlp 12:
+python -m src.edfa.report_plot --data_dir "datasets/pseudo_voigt/dataset_output_pseudo_voigt_12p" --run_dir "runs/dataset_output_pseudo_voigt_12p__mlp__spectrum_loss__global" --index 10 --save
+python -m src.edfa.report_plot --data_dir "datasets/pseudo_voigt/dataset_output_pseudo_voigt_12p" --run_dir "runs/dataset_output_pseudo_voigt_12p__mlp__spectrum_loss__global" --index 37 --save
+python -m src.edfa.report_plot --data_dir "datasets/pseudo_voigt/dataset_output_pseudo_voigt_12p" --run_dir "runs/dataset_output_pseudo_voigt_12p__mlp__spectrum_loss__global" --index 200 --save
+python -m src.edfa.report_plot --data_dir "datasets/pseudo_voigt/dataset_output_pseudo_voigt_12p" --run_dir "runs/dataset_output_pseudo_voigt_12p__mlp__spectrum_loss__global" --index 999 --save
+
+python -m src.edfa.report_plot --data_dir "datasets/pseudo_voigt/dataset_output_pseudo_voigt_12p" --run_dir "runs/dataset_output_pseudo_voigt_12p__mlp__spectrum_loss__per_sample" --index 10 --save
+python -m src.edfa.report_plot --data_dir "datasets/pseudo_voigt/dataset_output_pseudo_voigt_12p" --run_dir "runs/dataset_output_pseudo_voigt_12p__mlp__spectrum_loss__per_sample" --index 37 --save
+python -m src.edfa.report_plot --data_dir "datasets/pseudo_voigt/dataset_output_pseudo_voigt_12p" --run_dir "runs/dataset_output_pseudo_voigt_12p__mlp__spectrum_loss__per_sample" --index 200 --save
+python -m src.edfa.report_plot --data_dir "datasets/pseudo_voigt/dataset_output_pseudo_voigt_12p" --run_dir "runs/dataset_output_pseudo_voigt_12p__mlp__spectrum_loss__per_sample" --index 999 --save
+
+pseudo plots cnn 12:
+
+python -m src.edfa.report_plot --data_dir "datasets/pseudo_voigt/dataset_output_pseudo_voigt_12p" --run_dir "runs/dataset_output_pseudo_voigt_12p__cnn1d__spectrum_loss__global" --index 10 --save
+python -m src.edfa.report_plot --data_dir "datasets/pseudo_voigt/dataset_output_pseudo_voigt_12p" --run_dir "runs/dataset_output_pseudo_voigt_12p__cnn1d__spectrum_loss__global" --index 37 --save
+python -m src.edfa.report_plot --data_dir "datasets/pseudo_voigt/dataset_output_pseudo_voigt_12p" --run_dir "runs/dataset_output_pseudo_voigt_12p__cnn1d__spectrum_loss__global" --index 200 --save
+python -m src.edfa.report_plot --data_dir "datasets/pseudo_voigt/dataset_output_pseudo_voigt_12p" --run_dir "runs/dataset_output_pseudo_voigt_12p__cnn1d__spectrum_loss__global" --index 999 --save
+
+
+python -m src.edfa.report_plot --data_dir "datasets/pseudo_voigt/dataset_output_pseudo_voigt_12p" --run_dir "runs/dataset_output_pseudo_voigt_12p__cnn1d__spectrum_loss__per_sample" --index 10 --save
+python -m src.edfa.report_plot --data_dir "datasets/pseudo_voigt/dataset_output_pseudo_voigt_12p" --run_dir "runs/dataset_output_pseudo_voigt_12p__cnn1d__spectrum_loss__per_sample" --index 37 --save
+python -m src.edfa.report_plot --data_dir "datasets/pseudo_voigt/dataset_output_pseudo_voigt_12p" --run_dir "runs/dataset_output_pseudo_voigt_12p__cnn1d__spectrum_loss__per_sample" --index 200 --save
+python -m src.edfa.report_plot --data_dir "datasets/pseudo_voigt/dataset_output_pseudo_voigt_12p" --run_dir "runs/dataset_output_pseudo_voigt_12p__cnn1d__spectrum_loss__per_sample" --index 999 --save
+
+
+

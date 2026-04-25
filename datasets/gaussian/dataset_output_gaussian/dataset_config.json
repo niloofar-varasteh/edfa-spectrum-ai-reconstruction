@@ -1,0 +1,24 @@
+{
+    "dataset_name": "EDFA_MultiHost_Spectrum_Dataset",
+    "version": "1.0",
+   "model_type": "gaussian",
+    "simulation_parameters": {
+        "num_samples": 10000,
+        "num_peaks": 8,
+        "wavelength_start": 1450,
+        "wavelength_end": 1650,
+        "points": 401
+    },
+    "normalization": {
+        "max_amp_scale": 20.0,
+        "max_width_scale": 40.0,
+        "method": "Global Fixed Scaling for Y, Sample-wise Max Scaling for X"
+    },
+    "class_names": [
+        "Experimental_Baseline",
+        "Reference_AlP_Silica",
+        "Silicate_L22",
+        "Phosphate_L28",
+        "Fluorozirconate_F88"
+    ]
+}

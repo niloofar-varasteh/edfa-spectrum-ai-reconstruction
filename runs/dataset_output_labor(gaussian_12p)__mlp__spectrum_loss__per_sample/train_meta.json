@@ -1,0 +1,14 @@
+{
+  "data_dir": "C:\\Users\\User\\PycharmProjects\\PythonLorence\\datasets\\gaussian\\dataset_output_labor(gaussian_12p)",
+  "model": "mlp",
+  "norm": "per_sample",
+  "epochs": 100,
+  "batch": 256,
+  "lr": 0.001,
+  "weight_decay": 1e-05,
+  "alpha": 0.3,
+  "beta": 1.0,
+  "seed": 42,
+  "profile": "gaussian",
+  "best_val_total": 0.018849864080548288
+}

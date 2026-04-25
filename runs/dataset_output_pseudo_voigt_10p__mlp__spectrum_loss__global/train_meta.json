@@ -1,0 +1,14 @@
+{
+  "data_dir": "C:\\Users\\User\\PycharmProjects\\PythonLorence\\datasets\\pseudo_voigt\\dataset_output_pseudo_voigt_10p",
+  "model": "mlp",
+  "norm": "global",
+  "epochs": 100,
+  "batch": 256,
+  "lr": 0.0001,
+  "weight_decay": 1e-05,
+  "alpha": 0.3,
+  "beta": 1.0,
+  "seed": 42,
+  "profile": "pseudo_voigt",
+  "best_val_total": 0.01886996540427208
+}

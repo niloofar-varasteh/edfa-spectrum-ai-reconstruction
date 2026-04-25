@@ -1,0 +1,23 @@
+{
+    "dataset_name": "EDFA_PseudoVoigt_8peaks",
+    "version": "2.0_PhysicsInformed",
+  "model_type": "pseudo_voigt",
+    "simulation_parameters": {
+        "num_samples": 10000,
+        "num_peaks": 8,
+        "wavelength_start": 1450,
+        "wavelength_end": 1650,
+        "points": 401
+    },
+    "normalization": {
+        "max_amp_scale": 2.0,
+        "max_width_scale": 40.0,
+        "method": "Global Fixed Scaling for Y, Sample-wise Max Scaling for X"
+    },
+    "class_names": [
+        "Target_MP980",
+        "Reference_Typ1",
+        "Reference_Typ2",
+        "Reference_Typ3"
+    ]
+}

@@ -1,0 +1,14 @@
+{
+  "data_dir": "C:\\Users\\User\\PycharmProjects\\PythonLorence\\datasets\\lorentzian\\dataset_output_labor(lorentzian_8p)",
+  "model": "mlp",
+  "norm": "global",
+  "epochs": 100,
+  "batch": 256,
+  "lr": 0.001,
+  "weight_decay": 1e-05,
+  "alpha": 0.3,
+  "beta": 1.0,
+  "seed": 42,
+  "profile": "lorentzian",
+  "best_val_total": 0.01459975615143776
+}
